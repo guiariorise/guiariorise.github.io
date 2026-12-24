@@ -130,5 +130,10 @@ rR();rP();rC();rF();rA();function gerarBug(){const d=$("bDesc").value.trim();if(
 mostrar("regras");
 if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 </script>
-</body>
+<button id="bm" style="position:fixed;right:14px;bottom:14px;z-index:99;background:#1fbf5f;color:#04210f;border:0;padding:12px 16px;border-radius:24px;font-weight:700;font-size:15px">🎵 Música</button>
+<audio id="am" src="natal.mp3" loop preload="auto"></audio>
+<script>
+const am=document.getElementById("am"),bm=document.getElementById("bm");
+bm.onclick=()=>{if(am.paused){am.play();bm.textContent="⏸️ Pausar"}else{am.pause();bm.textContent="🎵 Música"}};
+</script></body>
 </html>
